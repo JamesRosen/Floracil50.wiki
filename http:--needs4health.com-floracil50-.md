@@ -1,0 +1,5 @@
+Despite the fact that physical make-up challenges for ladies can really be archived in the 1960s, they were minimal more than swimming outfit challenges. The primary genuine ladies lifting weights rivalry is viewed as the one held in Canton, Ohio in 1978. Advanced by Henry McGhee, the initially <a href="http://needs4health.com/floracil50/">Floracil50</a> United States Women's National Physique Championship was the principal rivalry where the participants were judged exclusively on their strength instead of how well they looked in bathing suits. 
+
+By 1979, more ladies lifting weights rivalries were being held. The game, be that as it may, did not have an authorizing body until 1980. Known as the National Physique Committee, this association facilitated the main ladies' nationals and turned into the top beginner level rivalry for ladies working out in the United States. Moreover, 1980 denoted the primary Ms. Olympia rivalry, which is the most respected rivalry for ladies weight training experts. 
+
+Floracil50 @ http://needs4health.com/floracil50/
